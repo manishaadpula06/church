@@ -1,13 +1,28 @@
-node_modules/
-.expo/
-dist/
-npm-debug.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
-*.orig.*
-web-build/
+# secrets
 .env
+*.env
+application-local.properties
+
+# node/react
+node_modules/
+dist/
+build/
+
+# spring boot/java
+target/
+*.jar
+*.war
+
+# uploads
+uploads/
+church_uploads/
+assets/uploads/
+
+# logs
+*.log
+logs/
+
+# system/editor
 .DS_Store
+.vscode/
+.idea/

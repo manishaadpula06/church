@@ -1,0 +1,9 @@
+node_modules
+.expo
+dist
+web-build
+.git
+bibleapp/target
+bibleapp/uploads
+*.log
+.DS_Store
